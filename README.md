@@ -10,7 +10,7 @@
 
 O objetivo é que os alunos aprendam não apenas a programar, mas também a escrever testes antes da implementação, verificar resultados e refatorar o código com segurança.
 
-## Softwares que recomendo instalar
+## Softwares para instalar
 
 | Software                           | Finalidade                                                 |
 | ---------------------------------- | ---------------------------------------------------------- |
