@@ -95,21 +95,9 @@ Fazer um *commit* no Git e, automaticamente, executar todos os testes por meio d
 ### USO DE VENV OU DOCKER
 
 
-## **Ciclo TDD**
 
-**1. RED**
+<img width="784" height="381" alt="Captura de Tela 2026-12-01 às 12 40 02" src="https://github.com/user-attachments/assets/054ea581-4923-47bb-980c-a03bbdcf6213" />
 
-Escrever um teste que falha
-
-**2. GREEN**
-
-Implementar o mínimo para passar
-
-**3. REFACTOR**
-
-Melhorar o código sem quebrar os testes
-
-Repetir o ciclo para cada comportamento novo
 
 Por exemplo, IMPLEMENTAR uma função de cálculo de média.
 
